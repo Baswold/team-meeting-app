@@ -1,0 +1,18 @@
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+websockets==13.1
+python-multipart==0.0.12
+
+# API Clients
+anthropic==0.40.0
+openai==1.57.4
+google-generativeai==0.8.3
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.10.3
+aiofiles==24.1.0
+
+# Optional: For PDF processing
+pypdf==5.1.0
